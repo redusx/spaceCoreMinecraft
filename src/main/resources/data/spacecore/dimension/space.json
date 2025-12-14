@@ -1,0 +1,10 @@
+{
+  "type": "spacecore:space_type",
+  "generator": {
+    "type": "spacecore:space_generator",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "spacecore:space"
+    }
+  }
+}
